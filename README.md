@@ -1,6 +1,6 @@
 # fastgrant
 
-standalone rank grant plugin for luckperms, extracted from fastcore.
+standalone rank grant plugin for luckperms.
 
 ## usage
 
