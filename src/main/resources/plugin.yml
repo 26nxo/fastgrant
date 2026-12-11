@@ -1,0 +1,16 @@
+name: FastGrant
+version: '1.0'
+author: 26nxo
+main: dev.nxo26.fastgrant.FastGrant
+softdepend: [LuckPerms]
+
+commands:
+  grant:
+    description: grant a rank to a player
+    usage: /grant <player>
+    permission: fastgrant.grant
+    permission-message: '§cYou do not have permission to use this command.'
+
+permissions:
+  fastgrant.grant:
+    default: op
