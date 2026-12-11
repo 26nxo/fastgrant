@@ -3,6 +3,7 @@ package dev.nxo26.fastgrant.command;
 import dev.nxo26.fastgrant.grant.GrantRankMenu;
 import dev.nxo26.fastgrant.grant.GrantService;
 import dev.nxo26.fastgrant.util.Lang;
+import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
@@ -22,7 +23,7 @@ public final class GrantCommand implements CommandExecutor {
             return true;
         }
 
-        if (!GrantService.isAvailable()) {
+        if (!Bukkit.getPluginManager().isPluginEnabled("LuckPerms")) {
             player.sendMessage(Lang.get("common.luckperms-is-not-installed-or-not-enabled"));
             return true;
         }

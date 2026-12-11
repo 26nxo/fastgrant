@@ -34,10 +34,6 @@ public final class GrantService {
     private GrantService() {
     }
 
-    public static boolean isAvailable() {
-        return Bukkit.getPluginManager().isPluginEnabled("LuckPerms");
-    }
-
     public static void resolveTarget(String name, BiConsumer<UUID, String> success, Consumer<String> failure) {
         if (name == null || name.trim().isEmpty()) {
             failure.accept(Lang.get("grant.service.invalid-player-name"));
